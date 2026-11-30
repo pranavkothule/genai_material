@@ -1,0 +1,34 @@
+ChatCompletion(id='chatcmpl-436', 
+    choices=[Choice(finish_reason='stop', 
+                    index=0, 
+                    logprobs=None, 
+                    message=ChatCompletionMessage(content='You’re Pranav!', 
+                                                    refusal=None, 
+                                                    role='assistant', 
+                                                    annotations=None, 
+                                                    audio=None, 
+                                                    function_call=None, 
+                                                    tool_calls=None, 
+                                                    reasoning='The user says "my name is pranav" and asks "what is my name?" We must answer: "Your name is Pranav." Possibly mention that you heard it. Keep it friendly.'
+                                                    )
+                    )
+            ], 
+    created=1795667722, 
+    model='gpt-oss:20b', 
+    object='chat.completion',
+    metadata=None, 
+    moderation=None, 
+    service_tier=None, 
+    system_fingerprint='fp_ollama', 
+    usage=CompletionUsage(completion_tokens=57, 
+                            prompt_tokens=92, 
+                            total_tokens=149, 
+                            completion_tokens_details=None, 
+                            prompt_tokens_details=PromptTokensDetails(audio_tokens=None, 
+                                                                    cache_write_tokens=None, 
+                                                                    cached_tokens=81, 
+                                                                    image_tokens=None, 
+                                                                    text_tokens=None
+                                                                    )
+                        )
+    )

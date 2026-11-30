@@ -1,5 +1,6 @@
-from genai_material.p2_local_chat_assistant_steaming.app.chat import OpenAIChat
-from genai_material.p2_local_chat_assistant_steaming.app.history import (
+import bootstrap
+from app.chat import OpenAIChat
+from app.history import (
     add_user,
     add_assistant,
     get_messages
@@ -21,7 +22,7 @@ while True:
 
     print("\nAssistant:")
     response_text = ""
-    for token in chat_obj.generate_stream_reply(Ar 
+    for token in chat_obj.generate_stream_reply( 
         get_messages()
     ):
         response_text += token

@@ -1,0 +1,104 @@
+{'New-York-Resume-Template-Creative.pdf': {
+        "Candidate Name": "Robert Cooper",
+        "Contact Information": "1515 Pacific Ave, Los Angeles, CA 90291, United States; Phone: 3868683442",
+        "email": "email@email.com",
+        "Professional Summary": "Safety conscious, attentive Security Guard with eight years experience in protecting and guarding VIP individuals in the military and defense sectors. Proficient at observing surroundings and immediate settings for possible threats of nonhuman and human nature. Presently finishing a bachelor’s in criminal justice and qualified as a CPO (Certified Protection Guard).",
+        "projects": [],
+        "Work Experience": [
+            {
+                "Company": "ADT Security, Port Washington",
+                "Role": "Security Guard",
+                "Duration": "January 2021 — April 2022",
+                "Responsibilities": "Responsible for completing reports by recording information, observations, occurrences, and surveillance activities, including interviewing witnesses and acquiring signatures. Maintaining environments by monitoring the grounds and equipment controls. Logging into security headquarters on the hour during the day and every 2 hours with the night shift, notifying control of all in order statuses. Utilizing armed force when necessary, to protect company belongings, visitors, employees, and clients when needed. Apprehending suspects in the event of security breaches and detaining them until the police arrive on the scene."
+            },
+            {
+                "Company": "Copwatch, Jogbani",
+                "Role": "Security Guard",
+                "Duration": "January 2020 — April 2022",
+                "Responsibilities": "Primary purpose is to scan area of grounds for objects/items that seem out of place and notifying Center management of bags or packages that are unattended. Inspecting restrooms after closing time for vagrants/unauthorized personnel. Monitoring selected areas via CCTV app on smart devices. Ensure flawless equipment operation by finishing preventive maintenance necessities, reading the manufacturer\'s instructions, troubleshooting malfunctions, organizing for repairs if needed, and assessing new equipment and techniques."
+            }
+        ],
+        "Education": [
+            {
+                "Institution": "International Foundation for Protection Guards, Alexandria",
+                "Degree": "Certified Protection Guard Program (CPOP)",
+                "Year of Graduation": "2022"
+            },
+            {
+                "Institution": "ASIS International, North Naples",
+                "Degree": "Security Guard Certificate Program (SOCP)",
+                "Year of Graduation": "2022"
+            },
+            {
+                "Institution": "Hawaii Western College",
+                "Degree": "S.A.F.E. Approach Level II Training",
+                "Year of Graduation": "2019"
+            }
+        ],
+        "Skills": [
+            "Investigation skills",
+            "Safety compliance",
+            "Criminal justice knowledge",
+            "Restraining devices",
+            "Martial arts/Physical combat training"
+        ]
+    }, 'Stockholm-Resume-Template-Simple.pdf': {
+        "Candidate Name": "Jason Miller",
+        "Contact Information": "1515 Pacific Ave, Los Angeles, CA 90291, United States, 3868683442",
+        "email": "email@email.com",
+        "Professional Summary": "Experienced Amazon Associate with five years’ tenure in a shipping yard setting, maintaining an average picking/packing speed of 98%. Holds a zero error% score in adhering to packing specs and 97% error‑free ratio on packing records. Completed a certificate in Warehouse Sanitation and has a valid commercial driver’s license.",
+        "projects": [],
+        "Work Experience": [
+            {
+                "Company": "Amazon, Miami Gardens",
+                "Role": "Amazon Warehouse Associate",
+                "Duration": "January 2021 — July 2022",
+                "Responsibilities": "Performed all warehouse laborer duties such as packing, picking, counting, record keeping, and maintaining a clean area. Consistently maintained picking/packing speeds in the 98th percentile. Picked all orders with 100% accuracy despite high speeds. Maintained a clean work area, meeting 97.5% of the inspection requirements."
+            },
+            {
+                "Company": "Dunrea Laboratories, Orlando",
+                "Role": "Laboratory Inventory Assistant",
+                "Duration": "January 2019 — December 2020",
+                "Responsibilities": "Full‑time lab assistant in a small, regional laboratory tasked with participating in Kaizen Events, Gemba walks, and 5S to remove barriers and improve productivity. Filled the warehouse helper job description, which involved picking, packing, shipping, inventory management, and cleaning equipment. Saved 12% on UPS orders by staying on top of special deals. Cut down storage waste by 23% by switching to a Kanban system."
+            }
+        ],
+        "Education": [
+            {
+                "Institution": "Atlanta Technical College, Atlanta",
+                "Degree": "Associates Degree in Logistics and Supply Chain Fundamentals",
+                "Year of Graduation": "2022"
+            },
+            {
+                "Institution": "Southern New Hampshire University (SNHU), NH",
+                "Degree": "Online Graduate Certificate in Warehousing & Supply Chain Management",
+                "Year of Graduation": "2022"
+            },
+            {
+                "Institution": "Graduate School USA, Washington DC",
+                "Degree": "Warehousing, Operations, and Disposal Course",
+                "Year of Graduation": "2021"
+            }
+        ],
+        "Skills": [
+            "Cleaning Equipment",
+            "Mathematics",
+            "Deep Sanitation Practices",
+            "Warehousing",
+            "Operations",
+            "Disposal",
+            "Inventory Systems",
+            "Supply Chain Principles",
+            "5S",
+            "Kaizen Events",
+            "Gemba walks",
+            "Kanban system",
+            "Picking",
+            "Packing",
+            "Shipping",
+            "Record Keeping",
+            "Inventory Management",
+            "Quality Control",
+            "Process Improvement"
+        ]
+    }
+}

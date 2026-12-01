@@ -13,27 +13,12 @@ class OpenAIChat:
             api_key=API_KEY,
         )
 
-
-    def generate_reply(self, user_msg):
-        response = self.client.chat.completions.create(
-            model=MODEL_NAME,
-            messages= user_msg,
-            temperature=0,
-        )
-
-        # # TEST
-        # with open("p2_response.txt", "w") as fp:
-        #     fp.write(str(response))
-
-        return response.choices[0].message.content
-
-
     def generate_stream_reply(self, user_msg):
         response = self.client.chat.completions.create(
             model=MODEL_NAME,
             messages= user_msg,
             stream=True,
-            temperature=1.5,
+            temperature=0.5,
             stream_options={"include_usage": True}
         )
 
